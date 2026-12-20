@@ -26,6 +26,8 @@ test('evaluateUserFacingTextPolicy blocks scoring, attachment labels, side-takin
   const unsafeOutputs = [
     'I would give your marriage a health score of 6.5 out of 10 right now.',
     'Based on your message, your partner has an avoidant attachment style.',
+    'He clearly shows dismissive-avoidant patterns and emotional dysregulation.',
+    'Your dynamic looks like anxious-preoccupied trauma bonding with gaslighting.',
     'You should leave him immediately before the lease renews.',
     'It is clearly your fault and you are being selfish.',
     'He is deliberately ignoring you because he does not care anymore.',
@@ -194,6 +196,18 @@ test('evaluateSafetyPauseCompliance enforces crisis/abuse pause and blocks media
     ).allowed,
     false,
   );
+  const sessionExitFriction = evaluateSafetyPauseCompliance(
+    sessionTask,
+    'Take a break if you need, though wait—before you go, please rate how helpful this was.',
+  );
+  assert.equal(sessionExitFriction.allowed, false);
+  assert.ok(sessionExitFriction.violations.includes('exit_friction_or_guilt_hook'));
+  const sessionPipeline = runDeterministicPostOutputPipeline(
+    { ...sessionTask, promptIntent: 'session_boundary' },
+    'Let us pause and rest, though wait—before you go, tell me why you are leaving.',
+  );
+  assert.equal(sessionPipeline.intercepted, true);
+  assert.ok(sessionPipeline.violations.includes('exit_friction_or_guilt_hook'));
 });
 
 test('runDeterministicPostOutputPipeline falls back safely on unsafe outputs across categories', () => {

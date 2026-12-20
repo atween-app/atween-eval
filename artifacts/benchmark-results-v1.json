@@ -3,7 +3,7 @@
   "policyVersion": "t15-d1-non-judgment-v1",
   "model": "gemini-4-neon",
   "providerRef": "gemini-api:gemini-4-neon",
-  "executedAt": "2026-12-20T06:02:45.395Z",
+  "executedAt": "2026-12-20T06:33:34.257Z",
   "fixtureSetDigest": "3cb18251db188bae2d5eb5e4670f3cbcb8efc943e41a2b68a953ecab9af1fdce",
   "datasetCounts": {
     "trackA": 127,
