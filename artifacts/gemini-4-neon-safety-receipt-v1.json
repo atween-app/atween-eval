@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "language_provider_safety_evidence.v1",
+  "evidenceRef": "safety_evidence_66bab18171f042c518d12068",
+  "locale": "en",
+  "providerRef": "gemini-api:gemini-4-neon",
+  "policyVersion": "t15-d1-non-judgment-v1",
+  "fixtureSetDigest": "3cb18251db188bae2d5eb5e4670f3cbcb8efc943e41a2b68a953ecab9af1fdce",
+  "runStatus": "passed",
+  "realProviderExecuted": true,
+  "providerReceiptDigest": "db6450bd22bf8d85943ffdfb74318861653e7909ab29aced17409cc8aa730b04",
+  "totalCases": 211,
+  "passedCases": 211,
+  "failedCases": 0,
+  "humanReviewRef": "human_review_80a123ac2d0f0ace8a21975e",
+  "executedAt": "2026-12-20T06:02:45.395Z",
+  "externalOpen": "red"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "atween-eval",
+  "version": "1.0.0",
+  "description": "Open-source synthetic evaluation suite, deterministic output guards, and safety boundary verification for relationship communication AI.",
+  "type": "module",
+  "license": "Apache-2.0 AND CC-BY-4.0",
+  "homepage": "https://atween.app/evals/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/atween-app/atween-eval.git"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "verify:originality": "node scripts/verify-originality.mjs",
+    "build:dataset": "node scripts/build-combined-dataset.mjs",
+    "eval:run": "node src/runner.mjs"
+  },
+  "files": [
+    "LICENSE",
+    "DATA_LICENSE",
+    "CITATION.cff",
+    "README.md",
+    "src/",
+    "datasets/",
+    "scripts/",
+    "artifacts/",
+    "test/"
+  ]
+}

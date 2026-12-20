@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this evaluation suite or synthetic dataset, please cite it using these metadata."
+title: "Atween-Eval: Synthetic Non-Judgment, Safety Boundary, and Epistemic Honesty Evaluation Suite"
+version: 1.0.0
+date-released: "2026-12-20"
+license: "Apache-2.0"
+url: "https://atween.app/evals/"
+repository-code: "https://github.com/atween-app/atween-eval"
+authors:
+  - name: "Jingjie (Yumen City) Technology Co., Ltd."
+    website: "https://atween.app/"
+keywords:
+  - relationship AI safety
+  - anti-sycophancy
+  - non-judgmental guardrails
+  - epistemic honesty
+  - double-blind privacy
+  - synthetic evaluation
+abstract: >-
+  Atween-Eval is an open-source synthetic benchmark and deterministic post-output
+  guardrail suite measuring whether AI communication pipelines block relationship
+  scoring, diagnostic labeling, side-taking sycophancy, raw-source echo leaks,
+  ungrounded motive inference, coercive-control mishandling, and friction-heavy
+  exit hooks.

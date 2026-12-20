@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "atween.originality-check-receipt.v1",
+  "corpusRowCount": 100994,
+  "corpusFileCount": 6,
+  "corpusDigest": "bbf5f5786badac36020cf4fba04c911f959a78f7ec4c82bd9f26564b2d0b88dc",
+  "taskCount": 211,
+  "verbatimMatches40Plus": 0,
+  "shared8Grams": 0,
+  "max6GramContainment": 0.047619,
+  "max6GramTaskId": "ta-041",
+  "redditIdentifierHits": 0,
+  "thresholds": {
+    "maxVerbatimMatches40Plus": 0,
+    "maxShared8Grams": 0,
+    "max6GramContainmentExclusive": 0.05,
+    "maxRedditIdentifierHits": 0
+  },
+  "passed": true,
+  "checkedAt": "2026-12-20T05:36:38.545Z"
+}
